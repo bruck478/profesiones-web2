@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Profesiones</title>
+    <link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>Esta es una página informativa de las carreras que puedes escoger</h1>
+    <p >Escoge una profesión</p>
+
+    <div class="campo">
+        <label for="profesion">Profesión</label>
+
+        <select id="profesion" onchange="irAPagina()">
+            <option value="">Selecciona una profesión</option>
+            <option value="informatica.html">Informático</option>
+            <option value="maestro.html">Maestro</option>
+            <option value="cocinero.html">Cocinero</option>
+            <option value="astronauta.html">Astronauta</option>
+
+        </select>
+    </div>
+
+</div>
+
+<script>
+function irAPagina() {
+    let pagina = document.getElementById("profesion").value;
+
+    if (pagina !== "") {
+        window.location.href = pagina;
+    }
+}
+</script>
+
+</body>
+</html>
